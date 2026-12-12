@@ -24,6 +24,30 @@
           "value": "形式化目标涵盖任意实数对和任意大的公共分母。证明将确认全称猜想。否证将给出一对实数，使两个最近整数距离的加权乘积在所有充分大的分母处都远离零。"
         }
       },
+      "review": {
+        "boundary_cases": "n=0 被 N<n 排除。整数输入的距离为 0，半整数的两个最近整数距离相等。任一参数有理时可取其分母任意大的正倍数，令对应因子为 0。",
+        "correspondence": {
+          "conclusion": "每个正误差和每个门槛之上，都有一个共同分母 n，使 n 乘两项最近整数距离所得的实数积严格小于该误差。",
+          "correspondence": "该乘积非负。原下极限为零，当且仅当每个尾段都有小于任意给定正误差的项。对于上游实值 Filter.liminf，一维 Dirichlet 逼近使 n‖nα‖ ≤ 1 沿无界的 n 成立，而 ‖nβ‖ ≤ 1/2，因此每个尾段的下确界同时有 0 下界和 1/2 上界。用严格门槛 N < n 与通常的 n ≥ N 取同一组尾段。",
+          "definitions": "取整 round x 为整数。它实现所有整数到 x 的距离的最小值，故取绝对差得到原文的最近整数距离。",
+          "hypotheses": "α、β 遍历全体实数。正误差 ε 与自然数门槛 N 是重述下极限所需的量词。N < n 使自然数见证 n 自动为正。",
+          "reviewer": "site-review-JE3oUXiLAkwUxVVjD5ageRwIh0s8ErL7yPyhecHLIMg",
+          "scope": "覆盖第 495 题整个经典两实数猜想。原刊提到的 √2、√3 仍是全称命题的实例。第 238 至 239 页另起的式（I.34.2）及随后的二次型提问属于另一问题。",
+          "source_statement": "Erdős 1961 年《Some unsolved problems》第一部分第 34 题，印刷页 238，式（I.34.1）。Bloom 第 495 题保留了同一全称提问。"
+        },
+        "dependencies": "冻结目标导入 Mathlib，以实数、整数取整、绝对值、自然数及其强制转换定义命题。上游声明是静态语义比对的依据。上述归约使用最近整数性质、下极限尾段刻画及一维 Dirichlet 逼近。",
+        "domains": "实数 α、β、ε，自然数 N 和 n，取整结果属于整数。只在取整距离和乘积中把相应整数或自然数嵌入实数。",
+        "evidence": {
+          "audit_sha256": "eac20f0ba19c9eb9cb131c697f01aa64433ad1b9c0e2bd98a7b7b203d6cfd981",
+          "owner_pull_request": 1,
+          "proposal_sha256": "34602804bce825746a0512b5cc6a3c05c5019aaaa92863143184d9d19b08a390"
+        },
+        "nonvacuity": "对每个 N 都有正整数候选，并且目标要求同一候选满足严格误差界。任意参数为有理数的情形存在显式零乘积见证。实数对的全称量词仍包含两个无理数。",
+        "preparer": "site-publication-993288170b994c8f16ea4bc46238b594405ed954",
+        "reviewer": "site-review-JE3oUXiLAkwUxVVjD5ageRwIh0s8ErL7yPyhecHLIMg",
+        "source_sha256": "9ebccfcb1a5b8cbce3dd89fc6ca5e4c38c0ed2477b226d9dc41359efdf670459",
+        "target_digest": "a694e8fefe6a111ecf71f9f67565ebd4d38d943af7c8b40ac3500afffb67d053"
+      },
       "source": {
         "authors": [
           "John Edensor Littlewood"
@@ -34,7 +58,7 @@
         "revision": "993288170b994c8f16ea4bc46238b594405ed954",
         "sha256": "9ebccfcb1a5b8cbce3dd89fc6ca5e4c38c0ed2477b226d9dc41359efdf670459"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a694e8fefe6a111ecf71f9f67565ebd4d38d943af7c8b40ac3500afffb67d053"
     }
   }

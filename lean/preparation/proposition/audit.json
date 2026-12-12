@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零、负数、有理数和任意无理数均在量词范围内。",
+      "clause": "real-pair",
+      "conclusion": "同一个下极限条件应用于每个实数对。",
+      "definitions": "ℝ 与题面所指实数域一致。",
+      "dependencies": "使用 Mathlib 的实数类型。",
+      "hypotheses": "没有额外的有理性、正性、独立性或连分数条件。",
+      "nonvacuity": "实数域含零且允许任意二元组。",
+      "quantifiers": "∀ (α β : ℝ) 同时量化两个可独立选择的实数。",
+      "scope_and_credit": "与 Littlewood 在 Erdős 式（I.34.1）中被记载的全称范围及 Bloom 第 495 题一致。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "整数距离为零，半整数无论选相邻哪个整数均给出二分之一。",
+      "clause": "nearest-integer",
+      "conclusion": "|x - (round x : ℝ)| 给出题面定义的最近整数距离。",
+      "definitions": "round x 是一个整数。Mathlib 的 round_le 给出它到 x 的绝对距离不超过任意整数到 x 的距离，因此它达到最小值。",
+      "dependencies": "使用 Mathlib 的 round、round_le、整数到实数的强制转换及绝对值。",
+      "hypotheses": "对所有实数适用，包含整数和半整数。",
+      "nonvacuity": "round x 对每个实数给出达到下界的整数见证。",
+      "quantifiers": "局部函数对每个实数 x 使用相同定义。",
+      "scope_and_credit": "对应原刊式（I.34.1）后的距离定义和固定上游声明的 distToNearestInt。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "N=0 时 n=0 不合格。有限初段不会改变下极限。",
+      "clause": "positive-index",
+      "conclusion": "误差条件必须在任意远处命中。",
+      "definitions": "N < n 使见证落在趋向无穷的自然数尾段。",
+      "dependencies": "使用自然数严格次序和自然数尾段的共尾性。",
+      "hypotheses": "N 从 0 起任取。N < n 蕴含 n ≥ 1。",
+      "nonvacuity": "任意自然数 N 都有更大的正整数，实际所求还须满足联合误差条件。",
+      "quantifiers": "每个自然数 N 都要求存在一个可随参数、误差和门槛变化的自然数 n。",
+      "scope_and_credit": "保持 Bloom 和 Formal Conjectures 中 n 趋向无穷的下极限范围。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "任一距离为零时乘积为零。负参数通过绝对距离处理。",
+      "clause": "common-denominator",
+      "conclusion": "表达式保留 n 乘以最近整数距离 ‖nα‖ 和 ‖nβ‖ 的乘积。",
+      "definitions": "自然数 n 转为实数后，既是权重，也是 α 和 β 各自的乘数。",
+      "dependencies": "使用实数乘法、自然数到实数的强制转换和局部最近整数距离定义。",
+      "hypotheses": "只要求 n 属于所选正整数尾段。",
+      "nonvacuity": "同一个 n 必须让整个加权乘积满足误差界。",
+      "quantifiers": "两个距离项和外部权重共用存在量词绑定的同一个 n。",
+      "scope_and_credit": "保留原刊式（I.34.1）、Bloom 第 495 题与固定上游声明的权重及两个因子。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "ε=0 不在量化要求内。允许原序列本身不收敛，也允许个别项为零。",
+      "clause": "zero-liminf",
+      "conclusion": "若下极限为零，每个尾段下确界为零，故有项严格小于 ε。若任一尾段任意接近零，则各尾段下确界为零，下极限为零。否定全称命题给出某个实数对与某个正下界，该下界适用于整个尾段。",
+      "definitions": "下极限由尾段下确界的上确界给出。乘积非负。一维 Dirichlet 逼近给出无界的 n 满足 n‖nα‖ ≤ 1，有理时用分母倍数，无理时由逼近误差趋于零排除有限的 n。再用 ‖nβ‖ ≤ 1/2 得每个尾段下确界至多 1/2。",
+      "dependencies": "静态数学对应使用尾段下确界、一维 Dirichlet 逼近和最近整数距离至多二分之一。",
+      "hypotheses": "ε 严格为正。非负性来自自然数权重和绝对值，尾段下确界有共同实数上下界。",
+      "nonvacuity": "ε 可以任意小，N 可以任意大。有限多个正例或直线上的几乎处处结果不足以确立全称命题。",
+      "quantifiers": "α、β 固定后，对每个正实误差 ε 和每个自然数 N，存在 n>N 使乘积小于 ε。",
+      "scope_and_credit": "覆盖式（I.34.1）的完整是非问。Erdos495.erdos_495 是带 sorry 的上游题面。Hofer 记载经典问题对应的对偶表述尚未解决，Einsiedler 等与 Chow、Yang 的结果保留各自的部分范围。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "34602804bce825746a0512b5cc6a3c05c5019aaaa92863143184d9d19b08a390",
+  "repository": "lean4human/L4H-20261212-174609-2D20-LittlewoodSimultaneousDiophantineApproximation",
+  "reviewer_operation": "site-review-JE3oUXiLAkwUxVVjD5ageRwIh0s8ErL7yPyhecHLIMg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Rényi 档案原刊第 238 页将式（I.34.1）引为“Problem of LITTLEWOOD”，询问两个任意实数的最近整数距离加权乘积的下极限是否为零。讨论有界部分商及 √2、√3 是说明和特例。另起的二次型问题有独立对象和条件，Bloom 第 495 题只收录式（I.34.1）。冻结双语和固定上游 Lean 都保留整条全称提问，冻结目标用逐尾段的误差界给出等价表述。管理详情的作者、1961 年来源年份、题型、未解引文和部分结果与文献相符。",
+  "source_digest": "9ebccfcb1a5b8cbce3dd89fc6ca5e4c38c0ed2477b226d9dc41359efdf670459",
+  "target_id": "proposition"
+}

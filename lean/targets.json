@@ -31,8 +31,8 @@
         "locator": "Erdős, Some unsolved problems, 1961, Part I, Problem 34, p. 238, equation (I.34.1). 埃尔德什 1961 年《若干未解决的问题》第一部分第 34 题，第 238 页，式（I.34.1）。",
         "path": "README.md",
         "prior_credit": "J. E. Littlewood posed the conjecture, which Paul Erdős recorded in 1961. T. F. Bloom’s index lists it as Problem 495. The Formal Conjectures Authors supplied the Lean statement Erdos495.erdos_495. Einsiedler, Katok, and Lindenstrauss proved that the exceptional set has Hausdorff dimension zero. Chow and Yang gave a strengthened almost-everywhere result on every line.\n\nJ. E. 利特尔伍德提出猜想，保罗·埃尔德什于 1961 年记载。T. F. Bloom 的题录将其列为第 495 题。Formal Conjectures 项目作者给出上游 Lean 题面 Erdos495.erdos_495。Einsiedler、Katok 与 Lindenstrauss 证明例外集的豪斯多夫维数为零。Chow 与 Yang 给出每条直线上几乎处处成立的加强结果。",
-        "revision": "7a5b88cdd099eb3f8ebb468d251545b3f7fca149",
-        "sha256": "340ec62546a5c7e92a56de567f78d73ed839ec39f790570534ba6ab2ec75e314"
+        "revision": "993288170b994c8f16ea4bc46238b594405ed954",
+        "sha256": "9ebccfcb1a5b8cbce3dd89fc6ca5e4c38c0ed2477b226d9dc41359efdf670459"
       },
       "state": "preparing",
       "target_digest": "a694e8fefe6a111ecf71f9f67565ebd4d38d943af7c8b40ac3500afffb67d053"
